@@ -1,0 +1,26 @@
+{
+  "name": "agentify-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agentify MVP - AI Agent Marketplace with Stripe & Dify integration",
+  "scripts": {
+    "dev": "pnpm --parallel --stream dev",
+    "build": "pnpm --recursive build",
+    "lint": "pnpm --recursive lint",
+    "type-check": "pnpm --recursive type-check",
+    "clean": "pnpm --recursive clean"
+  },
+  "keywords": [
+    "ai-agents",
+    "marketplace",
+    "nextjs",
+    "stripe",
+    "dify"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
